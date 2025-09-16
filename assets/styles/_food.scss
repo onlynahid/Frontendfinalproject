@@ -1,0 +1,40 @@
+.food-container {
+  background-image: url("../images/background_1.jpg");
+}
+
+.food-container .food-group {
+  background: #fff;
+  width: fit-content;
+  padding: 40px 30px;
+  display: flex;
+  margin: 0 auto;
+  top: -50px;
+  gap: 26px;
+  position: relative;
+  z-index: 5;
+}
+
+
+.food-container .food-group .food-box {
+  display: flex;
+  width: 320px;
+  flex-direction: column;
+}
+
+.food-box .food-image img {
+  width: 100%;
+}
+
+.food-box .food-title {
+  font-family: "Oswald", sans-serif;
+  margin: 14px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+.food-box .food-desc {
+  font-size: 15px;
+  margin-top: 10px;
+  color: #707070;
+}

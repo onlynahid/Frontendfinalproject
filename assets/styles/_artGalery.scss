@@ -1,0 +1,88 @@
+.art-galery-container {
+  background-color: #111;
+  padding-bottom: 20px;
+}
+
+
+.art-galery-container .head_ {
+  display: flex;
+  align-items: center;
+  padding: 30px 120px;
+  margin-bottom: 25px;
+  justify-content: space-between;
+}
+
+.art-galery-container .head_ nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.art-galery-container .head_ nav .logo_text {
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-size: 25px;
+  margin-right: 20px;
+}
+.art-galery-container .head_ nav ul {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.art-galery-container .head_ nav ul a {
+  color: #ffd71b;
+  text-decoration: none;
+  transition: .2s all;
+  font-size: 15px;
+}
+
+.art-galery-container .head_ nav ul li:first-child a{
+  color: #fff;
+}
+
+.art-galery-container .head_ nav ul a:hover {
+  color: #fff;
+}
+
+.art-galery-container .head_ button {
+  padding: 12px 24px;
+  outline: none;
+  border: none;
+  transition: .2s all;
+  cursor: pointer;
+  font-family: "Oswald", sans-serif;
+  font-size: 17px;
+}
+
+.art-galery-container .head_ button:hover {
+  background: #ffd71b;
+}
+
+.owl-carousel {
+  color: #fff;
+}
+
+.owl-stage {
+  padding: 0 20px;
+}
+
+.owl-carousel.owl-drag .owl-item {
+  width: 300px !important;
+  height: 278px !important;
+  margin-right: 10px;
+}
+
+.owl-carousel.owl-drag .owl-item img {
+  width: 100%;
+  height: 100%;
+}
+
+.no-js .owl-carousel, .owl-carousel.owl-loaded {
+  height: 265px;
+}
+
+.owl-stage {
+  height: 266px;
+}
+

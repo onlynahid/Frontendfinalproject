@@ -1,0 +1,98 @@
+.award-container {
+  padding: 40px 0;
+  background-color: #fff;
+}
+
+.award-container .restoran-info {
+  flex: 2;
+}
+
+.award-container .table-opening {
+  flex: 1;
+  padding: 20px;
+  background: #000;
+  margin-left: 40px;
+}
+
+
+.table-opening .wrapper-2 {
+  border: 1px solid #707070;
+   color: #fff;
+}
+
+.table-opening .table-data {
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px;
+  padding-bottom: 15px;
+  gap: 15px;
+}
+
+.table-data .data {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.table-opening .content-title {
+  font-size: 22px;
+  font-family: "Oswald",sans-serif;
+  font-weight: 600;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  text-align: center;
+ 
+}
+
+.award-container .wrapper {
+  width: 80%;
+  align-items: center;
+  display: flex;
+  margin: 0 auto;
+}
+
+.award-container .content-title {
+  font-family: "Oswald", sans-serif;
+  font-size: 26px;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-bottom: 35px;
+}
+
+.award-container .content-desc {
+  color: #707070;
+  font-size: 15px;
+  line-height: 27px;
+}
+
+.award-container .awards {
+  display: flex;
+  margin: 35px 0;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.award-container .contact-info {
+  width: 520px;
+}
+
+.award-container .component-title {
+  font-size: 19px;
+  font-family: "Oswald", sans-serif;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.award-container .contact-group {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: 300px 300px;
+}
+
+.award-container .part {
+  font-size: 14px;
+  display: flex;
+  gap: 30px;
+  flex-direction: column;
+}

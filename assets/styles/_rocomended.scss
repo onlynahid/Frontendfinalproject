@@ -1,0 +1,78 @@
+.tovsiyye-container {
+  text-align: center;
+  background-image: url("../images/background_2.jpg");
+  padding: 50px 0;
+  color: #fff;
+}
+
+.tovsiyye-container .container-title {
+
+    font-family: "Oswald", sans-serif;
+    font-size: 27px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.tovsiyye-container .container-desc {
+  width: 60%;
+  margin: 0 auto;
+  margin-top: 20px;
+  letter-spacing: 0.3px;
+  line-height: 24px;
+  font-size: 14px;
+}
+
+.tovsiyye-container .wrapper {
+  width: 80%;
+  margin: 0 auto;
+  margin-bottom: 30px;
+  margin-top: 40px;
+}
+
+
+.tovsiyye-container .swiper-slide {
+  background: #fff;
+}
+
+.tovsiyye-container .slide-image img {
+  width: 100%;
+  height: 100%;
+}
+
+.tovsiyye-container .slide-price {
+  width: 50px;
+  height: 50px;
+  background: #ffd71b;
+  margin: 0 auto;
+  border-radius: 50%;
+  color: #000;
+  font-family: "Oswald",sans-serif;
+  display: grid;
+  place-items: center;
+  margin-top: -30px;
+  position: relative;
+  font-weight: 600;
+  z-index: 5;
+}
+
+.tovsiyye-container .slide-title {
+  margin-top: 20px;
+}
+
+.tovsiyye-container .slide-title a {
+  color: #000;
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-family: "Oswald", sans-serif;
+}
+
+.tovsiyye-container .slide-desc {
+  margin-top: 20px;
+  color: #707070;
+  line-height: 27px;
+  font-size: 15px;
+  padding: 5px 25px;
+  margin-bottom: 26px;
+}
